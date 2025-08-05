@@ -1,0 +1,42 @@
+{
+    "tripName": "STL Trip 2025",
+    "traveler": {
+      "name": "Alex Joseph",
+      "contact": {
+        "email": "akj@gmail.com",
+        "phone": "618-222-3333"
+      }
+    },
+    "destinations": [
+      {
+        "location": "Arch",
+        "arrivalDate": "2025-07-01",
+        "departureDate": "2025-07-01",
+        "activities": [
+          {
+            "title": "Arch Museum",
+            "time": "10:00 AM"
+          },
+          {
+            "title": "Arch Elevator",
+            "time": "2:30 PM"
+          }
+        ]
+      },
+      {
+        "location": "Zoo",
+        "arrivalDate": "2025-07-06",
+        "departureDate": "2025-07-06",
+        "activities": [
+          {
+            "title": "Penguin Exhibit",
+            "time": "11:00 AM"
+          },
+          {
+            "title": "Gorilla Exhibit",
+            "time": "3:00 PM"
+          }
+        ]
+      }
+    ]
+  }
